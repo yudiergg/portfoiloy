@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
     <link rel="stylesheet" href="css/main.css">
+    <script src="js/hamburger.js" defer></script>
     <title>엣지팜매니저UI디자인회사프로젝트</title>
 </head>
 <body>
@@ -13,17 +14,22 @@
             <div class="wrapper">
                 <h1 class="logo"><a href="index.html"><img src="./images/logo_w.svg" alt="한신희 그림으로 만들어진 로고"></a></h1>
                 <nav class="gnb">
-                    <ul class="personal_depth1">
-                        <li><a href="sejong.html"><span>SEJONG</span></a></li>
-                        <li><a href="aerok.html"><span>AERO-K</span></a></li>
-                        <li><a href="rot.html"><span>ROT</span></a></li>
-                        <li><a href="chonnam.html"><span>CHONNAM</span></a></li>
-                    </ul>
-                    <i class="skip">슬래쉬</i>
-                    <ul class="client_depth1">
-                        <li class="on"><a href="mannger.html"><span>MANNGER</span></a></li>
-                        <li><a href="count.html"><span>COUNT</span></a></li>
-                    </ul>
+                    <button class="gnb_toggle" type="button" aria-expanded="false" aria-label="프로젝트 메뉴 열기">
+                        <span></span><span></span><span></span>
+                    </button>
+                    <div class="gnb_menu">
+                        <ul class="personal_depth1">
+                            <li><a href="sejong.html"><span>SEJONG</span></a></li>
+                            <li><a href="aerok.html"><span>AERO-K</span></a></li>
+                            <li><a href="rot.html"><span>ROT</span></a></li>
+                            <li><a href="chonnam.html"><span>CHONNAM</span></a></li>
+                        </ul>
+                        <i class="skip">슬래쉬</i>
+                        <ul class="client_depth1">
+                            <li class="on"><a href="mannger.html"><span>MANNGER</span></a></li>
+                            <li><a href="count.html"><span>COUNT</span></a></li>
+                        </ul>
+                    </div>
                 </nav>
             </div>
         </header>

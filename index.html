@@ -6,6 +6,7 @@
     <script src="js/jquery-3.7.1.min.js"></script>
     <script src="js/swiper-bundle.min.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/hamburger.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
     <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
@@ -22,17 +23,22 @@
             <div class="wrapper">
                 <h1 class="logo"><a href="index.html"><img src="./images/logo_w.svg" alt="한신희 그림으로 만들어진 로고"></a></h1>
                 <nav class="gnb">
-                    <ul class="personal_depth1">
-                        <li><a href="sejong.html"><span>SEJONG</span></a></li>
-                        <li><a href="aerok.html"><span>AERO-K</span></a></li>
-                        <li><a href="rot.html"><span>ROT</span></a></li>
-                        <li><a href="chonnam.html"><span>CHONNAM</span></a></li>
-                    </ul>
-                    <i class="skip">슬래쉬</i>
-                    <ul class="client_depth1">
-                        <li><a href="mannger.html"><span>MANNGER</span></a></li>
-                        <li><a href="count.html"><span>COUNT</span></a></li>
-                    </ul>
+                    <button class="gnb_toggle" type="button" aria-expanded="false" aria-label="프로젝트 메뉴 열기">
+                        <span></span><span></span><span></span>
+                    </button>
+                    <div class="gnb_menu">
+                        <ul class="personal_depth1">
+                            <li><a href="sejong.html"><span>SEJONG</span></a></li>
+                            <li><a href="aerok.html"><span>AERO-K</span></a></li>
+                            <li><a href="rot.html"><span>ROT</span></a></li>
+                            <li><a href="chonnam.html"><span>CHONNAM</span></a></li>
+                        </ul>
+                        <i class="skip">슬래쉬</i>
+                        <ul class="client_depth1">
+                            <li><a href="mannger.html"><span>MANNGER</span></a></li>
+                            <li><a href="count.html"><span>COUNT</span></a></li>
+                        </ul>
+                    </div>
                 </nav>
             </div>
         </header>
@@ -121,6 +127,29 @@
                                     <em>Client</em>
                                     <div class="photo"><img src="./images/project_05.png" alt="엣지팜솔루션카운트UI디자인회사프로젝트"></div>
                                     <span>카운트 솔루션 UI 디자인</span>
+                                </a>
+                            </li>
+                        </ul>
+                        <ul>
+                            <li>
+                                <a href="#n">
+                                    <strong>Personal</strong>
+                                    <div class="photo"><img src="./images/project_01.png" alt="맵 디자인가이드 임시 프로젝트 이미지"></div>
+                                    <span>맵 디자인가이드</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#n">
+                                    <strong>Personal</strong>
+                                    <div class="photo"><img src="./images/project_02.png" alt="임시 프로젝트 1 이미지"></div>
+                                    <span>임시 프로젝트 1</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#n">
+                                    <strong>Personal</strong>
+                                    <div class="photo"><img src="./images/project_03.png" alt="임시 프로젝트 2 이미지"></div>
+                                    <span>임시 프로젝트 2</span>
                                 </a>
                             </li>
                         </ul>
