@@ -12,6 +12,9 @@
     color:#1e2124;
     word-break:keep-all;
 }
+.container {
+    padding-top:90px;
+}
 .map_guide .wrapper {
     max-width:1280px;
     margin:auto;
@@ -43,6 +46,7 @@
 .map_guide h3 {
     font-size:32px;
     line-height:1.5;
+    font-weight:700;
 }
 .map_guide h4 {
     font-size:22px;
@@ -112,6 +116,11 @@
     }
     .map_guide .guide_nav {
         display:none;
+    }
+}
+@media(max-width:1260px) {
+    .container {
+        padding-top:74px;
     }
 }
 .map_guide img[alt="적용 예시 목업"] {
