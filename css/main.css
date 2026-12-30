@@ -260,7 +260,7 @@ header .wrapper .gnb ul li a span:hover {
 .aerok_visual {
   position: relative;
   width: 100%;
-  background-image: url(../images/aerok/aerok_visual.jpg);
+  background-image: url(../../portfoiloy/images/aerok/aerok_visual.jpg);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -439,7 +439,7 @@ header .wrapper .gnb ul li a span:hover {
 
 .device {
   padding: 5.88em 0;
-  background: url(../images/aerok/bg_01.jpg) no-repeat center center/cover;
+  background: url(../../portfoiloy/images/aerok/bg_01.jpg) no-repeat center center/cover;
 }
 .device .wrapper {
   display: flex;
@@ -581,7 +581,7 @@ header .wrapper .gnb ul li a span:hover {
 .sejong_visual {
   position: relative;
   width: 100%;
-  background-image: url(../images/sejong/sejong_visual.jpg);
+  background-image: url(../../portfoiloy/images/sejong/sejong_visual.jpg);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -762,7 +762,7 @@ header .wrapper .gnb ul li a span:hover {
 
 .sejong_device {
   padding: 5.88em 0;
-  background: url(../images/sejong/sejong_footer_bg.jpg) no-repeat center center/cover;
+  background: url(../../portfoiloy/images/sejong/sejong_footer_bg.jpg) no-repeat center center/cover;
 }
 .sejong_device .wrapper {
   display: flex;
@@ -904,7 +904,7 @@ header .wrapper .gnb ul li a span:hover {
 .rot_visual {
   position: relative;
   width: 100%;
-  background-image: url(../images/rot/rot_visual.jpg);
+  background-image: url(../../portfoiloy/images/rot/rot_visual.jpg);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -1090,7 +1090,7 @@ header .wrapper .gnb ul li a span:hover {
 
 .rot_device {
   padding: 5.88em 0;
-  background: url(../images/rot/rot_footer_bg.jpg) no-repeat center center/cover;
+  background: url(../../portfoiloy/images/rot/rot_footer_bg.jpg) no-repeat center center/cover;
 }
 .rot_device .wrapper {
   display: flex;
@@ -1235,7 +1235,7 @@ header .wrapper .gnb ul li a span:hover {
 .ch_visual {
   position: relative;
   width: 100%;
-  background-image: url(../images/chonnam/visual01.jpg);
+  background-image: url(../../portfoiloy/images/chonnam/visual01.jpg);
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -1396,7 +1396,7 @@ header .wrapper .gnb ul li a span:hover {
 
 .ch_device {
   padding: 5.88em 0;
-  background: url(../images/chonnam/mobile_bg.jpg) no-repeat center center/cover;
+  background: url(../../portfoiloy/images/chonnam/mobile_bg.jpg) no-repeat center center/cover;
 }
 .ch_device .wrapper {
   display: flex;
@@ -1598,7 +1598,7 @@ header .wrapper .gnb ul li a span:hover {
   background-repeat: no-repeat;
   background-position: center center;
   background-size: contain;
-  background-image: url(../images/mian_group.png);
+  background-image: url(../../portfoiloy/images/mian_group.png);
   top: -36px;
   right: 61px;
   width: 442px;
@@ -1883,6 +1883,141 @@ footer .wrapper .behance a {
   header .wrapper .gnb ul {
     gap: 1.2em;
   }
+  .visual .wrapper {
+    height: clamp(460px, 60vw, 720px);
+    padding: 90px 20px 0;
+  }
+  .visual .wrapper .title span,
+  .visual .wrapper .title .inner span {
+    font-size: clamp(1.4rem, 3vw, 2.35rem);
+  }
+  .visual .wrapper .title .inner {
+    gap: clamp(0.6em, 2vw, 1.41em);
+    padding: 0 clamp(0.5em, 2vw, 1.41em);
+  }
+  .visual .wrapper .title .inner em {
+    font-size: clamp(2.4rem, 5.2vw, 4.11rem);
+  }
+  .visual .wrapper .title .inner::after {
+    top: clamp(-28px, -2.5vw, -16px);
+    right: clamp(12px, 4.8vw, 61px);
+    width: clamp(250px, 34vw, 442px);
+    height: auto;
+    aspect-ratio: 443 / 220;
+  }
+  .aerok_visual,
+  .sejong_visual,
+  .rot_visual,
+  .ch_visual {
+    margin-top: 90px;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 1920 / 947;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center center;
+  }
+  .sejong_visual {
+    aspect-ratio: 1920 / 867;
+    background-color: #fff;
+    background-size: 100% auto;
+    background-position: center bottom;
+  }
+  .rot_visual {
+    aspect-ratio: 1920 / 943;
+    background-color: #bd0020;
+  }
+  .ch_visual {
+    background-color: #1b1a1b;
+    background-image: linear-gradient(to right, rgba(19, 18, 19, 0.72) 0%, rgba(19, 18, 19, 0.42) 38%, rgba(19, 18, 19, 0) 62%), url(../../portfoiloy/images/chonnam/visual01.jpg);
+    background-repeat: no-repeat, no-repeat;
+    background-size: 100% 100%, 100% 100%;
+    background-position: center center, center center;
+  }
+  .aerok_visual .wrapper,
+  .sejong_visual .wrapper,
+  .rot_visual .wrapper,
+  .ch_visual .wrapper {
+    position: relative;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    height: 100%;
+    min-height: 0;
+    padding: 0;
+    justify-content: center;
+    gap: clamp(6px, 1.5vw, 22px);
+  }
+  .sejong_visual .wrapper {
+    justify-content: flex-start;
+    padding-top: clamp(10px, 2.8vw, 40px);
+    padding-bottom: 0;
+  }
+  .aerok_visual .wrapper .title,
+  .sejong_visual .wrapper .title,
+  .rot_visual .wrapper .title,
+  .ch_visual .wrapper .title {
+    gap: clamp(4px, 0.95vw, 15px);
+  }
+  .aerok_visual .wrapper .title h2,
+  .sejong_visual .wrapper .title h2,
+  .rot_visual .wrapper .title h2,
+  .ch_visual .wrapper .title h2 {
+    font-size: clamp(11px, 2.75vw, 36px);
+    line-height: 1.25;
+  }
+  .aerok_visual .wrapper .title ul,
+  .sejong_visual .wrapper .title ul,
+  .rot_visual .wrapper .title ul,
+  .ch_visual .wrapper .title ul {
+    gap: clamp(1px, 0.25vw, 4px);
+  }
+  .aerok_visual .wrapper .title ul li,
+  .sejong_visual .wrapper .title ul li,
+  .rot_visual .wrapper .title ul li,
+  .ch_visual .wrapper .title ul li {
+    flex-direction: row;
+    align-items: baseline;
+    gap: clamp(4px, 0.94vw, 16px);
+    font-size: clamp(6.5px, 1.15vw, 16px);
+    line-height: 1.35;
+    white-space: nowrap;
+  }
+  .aerok_visual .wrapper .inner,
+  .sejong_visual .wrapper .inner,
+  .rot_visual .wrapper .inner,
+  .ch_visual .wrapper .inner {
+    font-size: clamp(7px, 1.2vw, 18px);
+  }
+  .aerok_visual .wrapper .inner .renewal_site a,
+  .sejong_visual .wrapper .inner .renewal_site a,
+  .rot_visual .wrapper .renewal_site a,
+  .ch_visual .wrapper .inner .renewal_site a {
+    font-size: clamp(7px, 1.2vw, 18px);
+    padding: 0.45em 1.05em;
+    line-height: 1.2;
+  }
+  .aerok_visual .wrapper .arrow_div,
+  .sejong_visual .wrapper .arrow_div,
+  .rot_visual .wrapper .arrow_div,
+  .ch_visual .wrapper .arrow_div {
+    bottom: clamp(6px, 2.8vw, 52px);
+    height: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .aerok_visual .wrapper .arrow_div .arrow,
+  .sejong_visual .wrapper .arrow_div .arrow,
+  .rot_visual .wrapper .arrow_div .arrow,
+  .ch_visual .wrapper .arrow_div .arrow {
+    position: relative;
+  }
+  .aerok_visual .wrapper .arrow_div .arrow img,
+  .sejong_visual .wrapper .arrow_div .arrow img,
+  .rot_visual .wrapper .arrow_div .arrow img,
+  .ch_visual .wrapper .arrow_div .arrow img {
+    width: clamp(10px, 1.8vw, 25px);
+    height: auto;
+  }
   .project .project_popup .swiper,
   .project .project_popup .swiper ul {
     width: 100%;
@@ -1897,6 +2032,55 @@ footer .wrapper .behance a {
   .project .project_popup .swiper ul li a .photo {
     width: 100%;
     height: 400px;
+  }
+  .design_concept,
+  .sejong_design_concept,
+  .rot_design_concept,
+  .ch_design_concept,
+  .chonnam_design_concept,
+  .popup,
+  .sejong_popup,
+  .rot_popup,
+  .page_detail,
+  .sejong_page_detail,
+  .rot_page_detail,
+  .ch_page_detail {
+    padding: clamp(64px, 7.2vw, 110px) 0;
+  }
+  .design_concept .wrapper,
+  .sejong_design_concept .wrapper,
+  .rot_design_concept .wrapper,
+  .ch_design_concept .wrapper,
+  .chonnam_design_concept .wrapper,
+  .popup .wrapper,
+  .sejong_popup .wrapper,
+  .rot_popup .wrapper,
+  .device .wrapper,
+  .sejong_device .wrapper,
+  .rot_device .wrapper,
+  .ch_device .wrapper {
+    gap: clamp(20px, 2.2vw, 32px);
+  }
+  .design_concept .wrapper h2,
+  .sejong_design_concept .wrapper h2,
+  .rot_design_concept .wrapper h2,
+  .ch_design_concept .wrapper h2,
+  .chonnam_design_concept .wrapper h2,
+  .popup .wrapper h2,
+  .sejong_popup .wrapper h2,
+  .rot_popup .wrapper h2,
+  .device .wrapper h2,
+  .sejong_device .wrapper h2,
+  .rot_device .wrapper h2,
+  .ch_device .wrapper h2 {
+    font-size: clamp(20px, 2.5vw, 30px);
+    line-height: 1.3;
+  }
+  .device,
+  .sejong_device,
+  .rot_device,
+  .ch_device {
+    padding: clamp(64px, 7.2vw, 110px) 0;
   }
   .design_concept .wrapper .top_inner,
   .sejong_design_concept .wrapper .top_inner,
@@ -2048,19 +2232,33 @@ footer .wrapper .behance a {
   }
   .visual .wrapper {
     height: auto;
-    min-height: 100vh;
-    padding: 125px 20px 60px;
+    min-height: clamp(420px, 75vh, 640px);
+    padding: 110px 20px 60px;
+  }
+  .visual .wrapper .title {
+    max-width: 100%;
+  }
+  .visual .wrapper .title span,
+  .visual .wrapper .title .inner span {
+    font-size: clamp(1.2rem, 4.5vw, 1.8rem);
   }
   .visual .wrapper .title .inner {
     flex-wrap: wrap;
-    gap: 0.5em;
+    gap: 0.35em 0.5em;
     padding: 0;
   }
   .visual .wrapper .title .inner::after {
-    display: none;
+    display: block;
+    top: auto;
+    bottom: -16px;
+    left: -6px;
+    right: auto;
+    width: clamp(190px, 60vw, 270px);
+    height: auto;
+    aspect-ratio: 443 / 220;
   }
   .visual .wrapper .title .inner em {
-    font-size: 2.8rem;
+    font-size: clamp(2rem, 8.2vw, 2.8rem);
   }
   .about .wrapper {
     flex-direction: column;
@@ -2085,54 +2283,126 @@ footer .wrapper .behance a {
   .aerok_visual,
   .sejong_visual,
   .rot_visual,
-  .chonnam_visual {
-    height: auto;
-    min-height: 100vh;
+  .ch_visual {
+    margin-top: 74px;
+    margin-bottom: 64px;
+  }
+  .ch_visual {
+    margin-bottom: 0;
   }
   .aerok_visual .wrapper,
   .sejong_visual .wrapper,
   .rot_visual .wrapper,
-  .chonnam_visual .wrapper {
-    height: auto;
-    min-height: 100vh;
-    padding: 125px 0 60px;
+  .ch_visual .wrapper {
+    margin-left: 4vw;
+    margin-right: 4vw;
+    gap: clamp(5px, 1.5vw, 12px);
   }
-  .aerok_visual .wrapper .title h2,
-  .sejong_visual .wrapper .title h2,
-  .rot_visual .wrapper .title h2,
-  .chonnam_visual .wrapper .title h2 {
-    font-size: 2rem;
+  .sejong_visual .wrapper {
+    padding-top: clamp(8px, 2.2vw, 18px);
   }
   .aerok_visual .wrapper .title ul li,
   .sejong_visual .wrapper .title ul li,
   .rot_visual .wrapper .title ul li,
-  .chonnam_visual .wrapper .title ul li {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 3px;
+  .ch_visual .wrapper .title ul li {
+    font-size: clamp(6px, 1.25vw, 10px);
+    gap: clamp(3px, 0.9vw, 8px);
   }
   .aerok_visual .wrapper .title ul li span,
   .sejong_visual .wrapper .title ul li span,
   .rot_visual .wrapper .title ul li span,
-  .chonnam_visual .wrapper .title ul li span {
+  .ch_visual .wrapper .title ul li span {
     width: auto;
+  }
+  .aerok_visual .wrapper .inner,
+  .sejong_visual .wrapper .inner,
+  .rot_visual .wrapper > .renewal_site,
+  .ch_visual .wrapper .inner {
+    position: absolute;
+    top: calc(100% + 20px);
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+  }
+  .aerok_visual .wrapper .inner .renewal_site,
+  .sejong_visual .wrapper .inner .renewal_site {
+    width: 100%;
+  }
+  .aerok_visual .wrapper .inner .renewal_site a,
+  .sejong_visual .wrapper .inner .renewal_site a,
+  .rot_visual .wrapper > .renewal_site a,
+  .ch_visual .wrapper .inner .renewal_site a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 44px;
+    padding: 0 24px;
+    font-size: 1rem;
+    line-height: 1.2;
   }
   .design_concept,
   .sejong_design_concept,
   .rot_design_concept,
-  .chonnam_design_concept,
+  .ch_design_concept,
+  .chonnam_design_concept {
+    padding: clamp(48px, 9vw, 68px) 0 clamp(56px, 10.5vw, 76px);
+  }
   .popup,
   .sejong_popup,
   .rot_popup,
   .page_detail,
   .sejong_page_detail,
   .rot_page_detail,
-  .ch_page_detail,
+  .ch_page_detail {
+    padding: clamp(56px, 10.5vw, 76px) 0;
+  }
   .device,
   .sejong_device,
   .rot_device,
   .ch_device {
-    padding: 3em 0;
+    margin-top: 0;
+    padding: clamp(56px, 10.5vw, 80px) 0;
+  }
+  .design_concept .wrapper,
+  .sejong_design_concept .wrapper,
+  .rot_design_concept .wrapper,
+  .ch_design_concept .wrapper,
+  .chonnam_design_concept .wrapper,
+  .popup .wrapper,
+  .sejong_popup .wrapper,
+  .rot_popup .wrapper,
+  .device .wrapper,
+  .sejong_device .wrapper,
+  .rot_device .wrapper,
+  .ch_device .wrapper {
+    gap: 20px;
+  }
+  .design_concept .wrapper h2,
+  .sejong_design_concept .wrapper h2,
+  .rot_design_concept .wrapper h2,
+  .ch_design_concept .wrapper h2,
+  .chonnam_design_concept .wrapper h2,
+  .popup .wrapper h2,
+  .sejong_popup .wrapper h2,
+  .rot_popup .wrapper h2,
+  .device .wrapper h2,
+  .sejong_device .wrapper h2,
+  .rot_device .wrapper h2,
+  .ch_device .wrapper h2 {
+    font-size: 20px;
+    line-height: 1.35;
+  }
+  .design_concept .wrapper .top_inner .typography span,
+  .design_concept .wrapper .top_inner .typography strong,
+  .sejong_design_concept .wrapper .top_inner .typography span,
+  .sejong_design_concept .wrapper .top_inner .typography strong,
+  .rot_design_concept .wrapper .top_inner .typography span,
+  .rot_design_concept .wrapper .top_inner .typography strong,
+  .ch_design_concept .wrapper .top_inner .typography span,
+  .ch_design_concept .wrapper .top_inner .typography strong {
+    font-size: 1.25rem;
   }
   .design_concept .wrapper .top_inner,
   .sejong_design_concept .wrapper .top_inner,
@@ -2193,15 +2463,76 @@ footer .wrapper .behance a {
   .sejong_device .group,
   .rot_device .group,
   .ch_device .group {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5em;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6em;
+  }
+  .device .group .mobile,
+  .sejong_device .group .mobile,
+  .rot_device .group .mobile,
+  .ch_device .group .mobile,
+  .device .group .notebook,
+  .sejong_device .group .notebook,
+  .rot_device .group .notebook,
+  .ch_device .group .notebook {
+    align-items: center;
+    flex-shrink: 0;
+    gap: 0.45em;
+  }
+  .device .group .mobile i,
+  .sejong_device .group .mobile i,
+  .rot_device .group .mobile i,
+  .ch_device .group .mobile i,
+  .device .group .notebook i,
+  .sejong_device .group .notebook i,
+  .rot_device .group .notebook i,
+  .ch_device .group .notebook i {
+    width: 2.2rem;
+    height: 2.2rem;
+  }
+  .device .group .mobile .inner,
+  .sejong_device .group .mobile .inner,
+  .rot_device .group .mobile .inner,
+  .ch_device .group .mobile .inner,
+  .device .group .notebook .inner,
+  .sejong_device .group .notebook .inner,
+  .rot_device .group .notebook .inner,
+  .ch_device .group .notebook .inner {
+    width: auto;
+    gap: 0.15em;
+  }
+  .device .group .mobile .inner span,
+  .sejong_device .group .mobile .inner span,
+  .rot_device .group .mobile .inner span,
+  .ch_device .group .mobile .inner span,
+  .device .group .notebook .inner span,
+  .sejong_device .group .notebook .inner span,
+  .rot_device .group .notebook .inner span,
+  .ch_device .group .notebook .inner span {
+    width: auto;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .device .group .mobile .inner em,
+  .sejong_device .group .mobile .inner em,
+  .rot_device .group .mobile .inner em,
+  .ch_device .group .mobile .inner em,
+  .device .group .notebook .inner em,
+  .sejong_device .group .notebook .inner em,
+  .rot_device .group .notebook .inner em,
+  .ch_device .group .notebook .inner em {
+    font-size: 0.72rem;
+    color: #fff;
   }
   .device .group .line,
   .sejong_device .group .line,
   .rot_device .group .line,
   .ch_device .group .line {
-    display: none;
+    display: block;
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 12px;
   }
   footer .wrapper {
     min-height: 400px;

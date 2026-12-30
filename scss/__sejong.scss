@@ -9,7 +9,7 @@
 .sejong_visual {
     position: relative;
     width: 100%;
-    background-image: url(../images/sejong/sejong_visual.jpg);
+    background-image: url(../../portfoiloy/images/sejong/sejong_visual.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -182,7 +182,7 @@
 }
 .sejong_device {
     padding: 5.88em 0;
-    background: url(../images/sejong/sejong_footer_bg.jpg) no-repeat center center / cover;
+    background: url(../../portfoiloy/images/sejong/sejong_footer_bg.jpg) no-repeat center center / cover;
     .wrapper {
         @include flex-center;
         flex-direction: column;

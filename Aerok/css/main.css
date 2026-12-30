@@ -40,7 +40,7 @@
 .visual .swiper ul li a.popup_title_1 {
     align-items: center;
     justify-content: center;
-    background: url(../images/popup/visual_banner02.jpg) no-repeat center center / cover;
+    background: url(../../../portfoiloy/Aerok/images/popup/visual_banner02.jpg) no-repeat center center / cover;
 }
 .visual .swiper ul li a.popup_title_1 .logo {
     font-size: 0;
@@ -48,14 +48,14 @@
     width: 8.41rem;
     height: 27px;
     margin-bottom: 0.8rem;
-    background-image: url(../images/popup/visual\ logo.png);
+    background-image: url(../../../portfoiloy/Aerok/images/popup/visual\ logo.png);
 }
 .visual .swiper ul li a.popup_title_2 {
     align-items: center;
-    background: url(../images/popup/visual_banner01.jpg) no-repeat center center / cover;   
+    background: url(../../../portfoiloy/Aerok/images/popup/visual_banner01.jpg) no-repeat center center / cover;   
 }
 .visual .swiper ul li a.popup_title_3 {
-    background: url(../images/popup/visual_banner03.jpg) no-repeat center center / cover;
+    background: url(../../../portfoiloy/Aerok/images/popup/visual_banner03.jpg) no-repeat center center / cover;
 }
 .visual .swiper-pagination {
     position: static;
@@ -217,7 +217,7 @@
     right: -4.81rem;
     width: 3.94rem;
     height: 3.94rem;
-    background: url(../images/icon/h3_icon_04.png) no-repeat center center / contain;
+    background: url(../../../portfoiloy/Aerok/images/icon/h3_icon_04.png) no-repeat center center / contain;
 }
 /* 탭 메뉴 */
 .travel [role="tablist"] {
@@ -253,13 +253,13 @@
     height: 200px;
     padding: 2.35em 2.82em;
     margin-bottom: 2.82em;
-    background:linear-gradient(to right, rgba(0, 0, 0, 0.6) 20%, rgba(0, 0, 0, 0) 60%), url(../images/popup/event_popup_01.jpg) no-repeat center center / cover;
+    background:linear-gradient(to right, rgba(0, 0, 0, 0.6) 20%, rgba(0, 0, 0, 0) 60%), url(../../../portfoiloy/Aerok/images/popup/event_popup_01.jpg) no-repeat center center / cover;
     border-radius: 0.58rem;
     font-weight: 700;
     color: var(--bg-color);  
 }
 .travel #dognum_pannel .event_popup {
-    background:linear-gradient(to right, rgba(0, 37, 84, 1) 20%, rgba(0, 0, 0, 0) 60%), url(../images/popup/event_popup_02.jpg) no-repeat center center / cover;
+    background:linear-gradient(to right, rgba(0, 37, 84, 1) 20%, rgba(0, 0, 0, 0) 60%), url(../../../portfoiloy/Aerok/images/popup/event_popup_02.jpg) no-repeat center center / cover;
 }
 .travel .event_popup strong {
     font-size: var(--title-s);
@@ -434,7 +434,7 @@
     right: -3.2rem;
     width: 2.64rem;
     height: 2.64rem;
-    background: url(../images/icon/h3_icon_02.png) no-repeat center center / contain;
+    background: url(../../../portfoiloy/Aerok/images/icon/h3_icon_02.png) no-repeat center center / contain;
 }
 .event_ticket .swiper > ul > li {
     position: relative;
@@ -634,7 +634,7 @@
     right: -4.2rem;
     width: 3.44rem;
     height: 3.44rem;
-    background: url(../images/icon/h3_icon_05.png) no-repeat center center / contain;
+    background: url(../../../portfoiloy/Aerok/images/icon/h3_icon_05.png) no-repeat center center / contain;
 }
 
 .help .inner {
@@ -721,7 +721,7 @@
     right: -1.91rem;
     width: 2.94rem;
     height: 2.94rem;
-    background: url(../images/icon/h3_icon_01.png) no-repeat center center / contain;
+    background: url(../../../portfoiloy/Aerok/images/icon/h3_icon_01.png) no-repeat center center / contain;
 
 }
 .news .news_group {
@@ -736,7 +736,7 @@
     padding: 2.35em;
     border-radius: 0.58rem;
     color: var(--bg-color);
-    background: url(../images/news/fix_bg_01.jpg) no-repeat center center / cover;
+    background: url(../../../portfoiloy/Aerok/images/news/fix_bg_01.jpg) no-repeat center center / cover;
 }
 .news .news_group .sticky-anchor {
     height: auto !important;

@@ -1,7 +1,7 @@
 .ch_visual {
     position: relative;
     width: 100%;
-    background-image: url(../images/chonnam/visual01.jpg);
+    background-image: url(../../portfoiloy/images/chonnam/visual01.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -172,7 +172,7 @@
 }
 .ch_device {
     padding: 5.88em 0;
-    background: url(../images/chonnam/mobile_bg.jpg) no-repeat center center / cover;
+    background: url(../../portfoiloy/images/chonnam/mobile_bg.jpg) no-repeat center center / cover;
     .wrapper {
         @include flex-center;
         flex-direction: column;

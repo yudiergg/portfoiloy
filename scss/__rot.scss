@@ -9,7 +9,7 @@
 .rot_visual {
     position: relative;
     width: 100%;
-    background-image: url(../images/rot/rot_visual.jpg);
+    background-image: url(../../portfoiloy/images/rot/rot_visual.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -187,7 +187,7 @@
 }
 .rot_device {
     padding: 5.88em 0;
-    background: url(../images/rot/rot_footer_bg.jpg) no-repeat center center / cover;
+    background: url(../../portfoiloy/images/rot/rot_footer_bg.jpg) no-repeat center center / cover;
     .wrapper {
         @include flex-center;
         flex-direction: column;

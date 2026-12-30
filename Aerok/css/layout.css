@@ -40,7 +40,7 @@ header .logo a {
     height: 21px;
     font-size: 0;
     line-height: 0;
-    background: url(../images/popup/Aero_K_logo\ b.svg) no-repeat center center / contain;
+    background: url(../../../portfoiloy/Aerok/images/popup/Aero_K_logo\ b.svg) no-repeat center center / contain;
 }
 
 /* gnb 영역*/
@@ -253,7 +253,7 @@ footer .logo {
     height: 21px;
     font-size: 0;
     line-height: 0;
-    background: url(../images/popup/Aero_K_logo_w.svg) no-repeat center center / contain;
+    background: url(../../../portfoiloy/Aerok/images/popup/Aero_K_logo_w.svg) no-repeat center center / contain;
 }
 footer .wrapper {
     display: flex;

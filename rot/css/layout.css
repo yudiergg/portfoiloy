@@ -44,7 +44,7 @@ header .logo a {
     height: var(--header-h);
     font-size: 0;
     line-height: 0;
-    background: url(../images/logo/logo_w.svg) no-repeat center center / contain;
+    background: url(../../../portfoiloy/rot/images/logo/logo_w.svg) no-repeat center center / contain;
 }
 header .tnb {
     display: flex;

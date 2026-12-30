@@ -1,0 +1,310 @@
+@charset "UTF-8";
+
+:where(.map_guide) :where(*) {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+.map_guide {
+    font-family:Pretendard,system-ui,sans-serif;
+    font-size:17px;
+    line-height:1.5;
+    color:#1e2124;
+    word-break:keep-all;
+}
+.map_guide .wrapper {
+    max-width:1280px;
+    margin:auto;
+    padding:64px 24px;
+    display:grid;
+    grid-template-columns:220px minmax(0,1fr);
+    gap:56px;
+}
+.map_guide .guide_nav {
+    position:sticky;
+    top:24px;
+    align-self:start;
+    max-height:95vh;
+    overflow:auto;
+}
+.map_guide .guide_nav b {
+    display:block;
+    margin-top:24px;
+    padding-bottom:8px;
+    border-bottom:1px solid #cdd1d5;
+}
+.map_guide .guide_nav a {
+    display:block;
+    padding:6px 0;
+    color:#464c53;
+    text-decoration:none;
+}
+.map_guide h2,
+.map_guide h3 {
+    font-size:32px;
+    line-height:1.5;
+}
+.map_guide h4 {
+    font-size:22px;
+    font-weight:700;
+    color:#1e2124;
+    margin-top:48px;
+}
+.map_guide p,
+.map_guide li {
+    color:#58616a;
+    font-weight:400;
+}
+.map_guide figcaption {
+    font-size:15px;
+}
+.map_guide p,
+.map_guide ul {
+    margin-top:12px;
+}
+.map_guide ul {
+    padding-left:22px;
+}
+.map_guide .guide_section {
+    margin-top:96px;
+    border-top:1px solid #cdd1d5;
+    padding-top:32px;
+}
+.map_guide .guide_section>span {
+    color:#256ef4;
+    font-weight:700;
+}
+.map_guide figure {
+    margin-top:32px;
+}
+.map_guide img {
+    display:block;
+    max-width:100%;
+    margin:auto;
+    width:100%;
+    border:1px solid #cdd1d5;
+    border-radius:8px;
+    padding:20px;
+    background:#fff;
+}
+.map_guide figcaption {
+    color:#6d7882;
+    margin-top:8px;
+}
+.map_guide img[alt="배경 채움 색상"] {
+    width:160px;
+    margin:0;
+}
+.map_guide dl {
+    display:flex;
+    flex-wrap:wrap;
+    gap:16px 56px;
+    margin-top:32px;
+    padding:24px;
+    background:#f4f5f6;
+}
+.map_guide dd {
+    font-weight:700;
+}
+@media(max-width:900px) {
+    .map_guide .wrapper {
+        display:block;
+    }
+    .map_guide .guide_nav {
+        display:none;
+    }
+}
+.map_guide img[alt="적용 예시 목업"] {
+    border:0;
+    padding:0;
+}
+.map_guide .color_list {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:16px;
+    margin-top:16px;
+}
+.map_guide .color_chip {
+    border:1px solid #cdd1d5;
+    border-radius:12px;
+    overflow:hidden;
+    padding-bottom:14px;
+    display:flex;
+    flex-direction:column;
+}
+.map_guide .color_chip i {
+    height:112px;
+    border-bottom:1px solid #e6e8ea;
+    margin-bottom:12px;
+}
+.map_guide .color_chip b,
+.map_guide .color_chip code,
+.map_guide .color_chip small {
+    padding:0 14px;
+    overflow-wrap:anywhere;
+}
+.map_guide .color_chip code {
+    font:17px Pretendard,sans-serif;
+}
+.map_guide .color_chip small {
+    font-size:15px;
+    color:#6d7882;
+}
+@media(max-width:700px) {
+    .map_guide .color_list {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+}
+.map_guide .font_face,
+.map_guide .font_weight>div {
+    border:1px solid #cdd1d5;
+    border-radius:12px;
+    padding:24px;
+    margin-top:16px;
+}
+.map_guide .font_face b {
+    display:block;
+    font-size:32px;
+}
+.map_guide .font_weight {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+.map_guide .font_weight b {
+    display:block;
+    font-size:32px;
+}
+.map_guide .table_scroll {
+    overflow-x:auto;
+    margin-top:16px;
+}
+.map_guide table {
+    width:100%;
+    min-width:640px;
+    border-collapse:collapse;
+    border-top:2px solid #1e2124;
+}
+.map_guide th,
+.map_guide td {
+    padding:14px 12px;
+    border-bottom:1px solid #cdd1d5;
+    text-align:left;
+}
+.map_guide tr:first-child th {
+    background:#f4f5f6;
+}
+.map_guide .card_list {
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+    gap:16px;
+    margin-top:16px;
+}
+.map_guide .card {
+    border:1px solid #cdd1d5;
+    border-radius:12px;
+    overflow:hidden;
+    padding-bottom:16px;
+}
+.map_guide .card .card_stage {
+    height:144px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:24px;
+    background:#f4f5f6;
+    margin-bottom:12px;
+}
+.map_guide img.card_img {
+    border:0;
+    padding:0;
+    margin:0;
+    border-radius:0;
+    background:none;
+    max-width:90%;
+}
+.map_guide .card b,
+.map_guide .card small {
+    display:block;
+    padding:0 16px;
+}
+.map_guide .card small {
+    font-size:15px;
+    color:#58616a;
+}
+.map_guide .good {
+    border-top:4px solid #256ef4;
+}
+.map_guide .bad {
+    border-top:4px solid #d63d4a;
+}
+.map_guide .card .card_photo {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    background:#fff;
+    min-height:144px;
+    border-bottom:1px solid #e6e8ea;
+    margin-bottom:12px;
+}
+.map_guide .card_photo img.card_img {
+    width:auto;
+    max-width:100%;
+    max-height:420px;
+}
+.map_guide .card_list.wide {
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));
+}
+.map_guide .wide .card_photo img.card_img {
+    width:100%;
+    object-fit:contain;
+}
+.map_guide .step_list {
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    padding:0;
+    margin-top:16px;
+    counter-reset:n;
+    list-style:none;
+}
+.map_guide .step_list li {
+    flex:1;
+    min-width:150px;
+    background:#f4f5f6;
+    border-radius:12px;
+    padding:16px;
+    margin:0;
+    counter-increment:n;
+}
+.map_guide .step_list li:before {
+    content:counter(n,decimal-leading-zero);
+    display:block;
+    color:#256ef4;
+    font-weight:700;
+    margin-bottom:4px;
+}
+.map_guide .panel_box [fill="black"],
+.map_guide .panel_box>rect[stroke="black"] {
+    animation:on 6s ease-in-out infinite both;
+    animation-delay:var(--d);
+}
+.map_guide .panel_box [fill="black"] {
+    animation-name:onf;
+}
+.map_guide .panel_box>rect[stroke="black"] {
+    animation-name:ons;
+}
+@keyframes onf { 0%,15%,90%,100%{fill:#000}30%,75%{fill:#16a34a} }
+@keyframes ons { 0%,15%,90%,100%{stroke:#000}30%,75%{stroke:#16a34a} }
+@media(prefers-reduced-motion:reduce) {
+    .map_guide .panel_box [fill="black"] {
+        animation:none;
+        fill:#16a34a;
+    }
+    .map_guide .panel_box>rect[stroke="black"] {
+        animation:none;
+        stroke:#16a34a;
+    }
+}

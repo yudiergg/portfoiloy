@@ -21,7 +21,7 @@
 .aerok_visual {
     position: relative;
     width: 100%;
-    background-image: url(../images/aerok/aerok_visual.jpg);
+    background-image: url(../../portfoiloy/images/aerok/aerok_visual.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -192,7 +192,7 @@
 }
 .device {
     padding: 5.88em 0;
-    background: url(../images/aerok/bg_01.jpg) no-repeat center center / cover;
+    background: url(../../portfoiloy/images/aerok/bg_01.jpg) no-repeat center center / cover;
     .wrapper {
         @include flex-center;
         flex-direction: column;

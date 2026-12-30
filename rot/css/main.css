@@ -324,19 +324,19 @@
     border-radius: 2.35rem;
 }
 .core_value ul li .a {
-    background: url(../images/corevalue/core_value_01.svg) no-repeat center center /contain;
+    background: url(../../../portfoiloy/rot/images/corevalue/core_value_01.svg) no-repeat center center /contain;
     box-shadow: 7px -7px 22px 0px rgba(0, 0, 0, 0.1) inset;
 }
 .core_value ul li .b {
-    background: url(../images/corevalue/core_value_02.svg) no-repeat center center /contain;
+    background: url(../../../portfoiloy/rot/images/corevalue/core_value_02.svg) no-repeat center center /contain;
     box-shadow: 4px 9px 28px 0px rgba(0, 0, 0, 0.08);
 }
 .core_value ul li .c {
-    background: url(../images/corevalue/core_value_04.svg) no-repeat center center / contain ;
+    background: url(../../../portfoiloy/rot/images/corevalue/core_value_04.svg) no-repeat center center / contain ;
     box-shadow: 7px -7px 22px 0px rgba(0, 0, 0, 0.1) inset;
 }
 .core_value ul li .d {
-    background: url(../images/corevalue/core_value_03.svg) no-repeat center center /contain;
+    background: url(../../../portfoiloy/rot/images/corevalue/core_value_03.svg) no-repeat center center /contain;
     box-shadow: 7px -7px 22px 0px rgba(0, 0, 0, 0.1) inset;
 }
 /* 디폴트일때 */
@@ -385,7 +385,7 @@
 }
 .history {
     padding: 5.88em 0;
-    background: linear-gradient(rgba(0, 0, 0, 0) 40%, rgba(240, 0, 40, 0.2)),url(../images/stroy/stroy_bg.png) no-repeat center center / cover;
+    background: linear-gradient(rgba(0, 0, 0, 0) 40%, rgba(240, 0, 40, 0.2)),url(../../../portfoiloy/rot/images/stroy/stroy_bg.png) no-repeat center center / cover;
     height: auto;
     color: var(--bg-color);
 }
@@ -597,7 +597,7 @@
 .recipy .recipy_group .right {
     width: 130%;
     height: 32.94rem;
-    background: linear-gradient(rgba(0, 0, 0, 0) 40%, rgba(240, 0, 40, 0.5)),url(../images/recipy/recipy_01.jpg) no-repeat center center / cover;
+    background: linear-gradient(rgba(0, 0, 0, 0) 40%, rgba(240, 0, 40, 0.5)),url(../../../portfoiloy/rot/images/recipy/recipy_01.jpg) no-repeat center center / cover;
     border-radius: 1.17rem;
 }
 /* 공동으로 타이틀안에 영역 값을 줌*/
@@ -661,12 +661,12 @@
 }
 .recipy .recipy_group .left_group .top {
     height: 100%;
-    background: linear-gradient(rgba(0, 0, 0, 0) 40%, rgba(240, 0, 40, 0.5)),url(../images/recipy/recipy_02.jpg) no-repeat center center / cover;
+    background: linear-gradient(rgba(0, 0, 0, 0) 40%, rgba(240, 0, 40, 0.5)),url(../../../portfoiloy/rot/images/recipy/recipy_02.jpg) no-repeat center center / cover;
     border-radius: 1.17rem;
 }
 .recipy .recipy_group .left_group .bottom {
     height: 100%;
-    background: linear-gradient(rgba(0, 0, 0, 0) 40%, rgba(240, 0, 40, 0.5)),url(../images/recipy/recipy_03.jpg) no-repeat center center / cover;
+    background: linear-gradient(rgba(0, 0, 0, 0) 40%, rgba(240, 0, 40, 0.5)),url(../../../portfoiloy/rot/images/recipy/recipy_03.jpg) no-repeat center center / cover;
     border-radius: 1.17rem;
 }
 
